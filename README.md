@@ -198,11 +198,6 @@ pm2 start ecosystem.config.cjs
 curl http://localhost:3000/api/health
 ```
 
-### Production Deployment (Cloudflare Pages)
-
-**Prerequisites:**
-1. Cloudflare account with API token
-2. D1 database created: `samarth-production` (ID: 87f12659-3b70-4543-bae9-48b6d307ea9a)
 
 **Steps:**
 
@@ -232,38 +227,6 @@ npm run deploy
 git remote add origin https://github.com/USERNAME/project-samarth.git
 git push -u origin main
 ```
-
-## 📈 Future Enhancements
-
-### Phase 2 (Not Yet Implemented)
-
-1. **Enhanced Data Integration**
-   - Automated monthly data sync from data.gov.in APIs
-   - Support for more data sources (temperature, soil, irrigation)
-   - District-level rainfall data
-
-2. **Advanced Analytics**
-   - Machine learning for yield prediction
-   - Correlation coefficients calculation
-   - Seasonal pattern analysis
-   - Drought/flood impact assessment
-
-3. **Improved NLP**
-   - Integration with OpenAI GPT for better understanding
-   - Support for Hindi and regional language queries
-   - Context-aware follow-up questions
-
-4. **Extended Features**
-   - Export reports to PDF
-   - Custom dashboard creation
-   - Email alerts for data updates
-   - Mobile-responsive PWA
-
-5. **More Data Coverage**
-   - All Indian states and union territories
-   - More crops (50+ varieties)
-   - Historical data (1990-present)
-   - Pest and disease data
 
 ## 🎓 User Guide
 
